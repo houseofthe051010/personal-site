@@ -6,6 +6,8 @@ The introduction and profile links appear first. GitHub accounts are labeled pri
 
 LinkedIn and Stardance project details are marked as placeholders until confirmed. The YouTube channel and event submissions were identified from the owner's Slack messages and project review threads. No private messages or contact information are included in the page.
 
+The biography and additional Hack Club content incorporate the owner's supplied personal summary. Project descriptions, images, and available demos were checked against the linked GitHub repositories. Images in `assets/hack-*` come from those repositories. Dated project statuses are snapshots, not live results. The original achievement panels and garden-rover descriptions are preserved.
+
 ## Updating the page
 
 - Edit `index.html` to update the introduction or project details.

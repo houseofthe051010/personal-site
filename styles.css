@@ -40,6 +40,7 @@ summary:hover { background: #edf3ff; }
 summary:focus-visible { outline: 3px solid #202a38; outline-offset: 3px; }
 .island-content { padding: 0 .9rem .9rem; }
 .project-status { color: #505c6d; font-size: .9rem; }
+.hack-project-image img { width: 100%; max-width: 640px; max-height: 440px; object-fit: contain; }
 .chooser { padding-bottom: 1.4rem; }
 .chooser h2 { margin: 0 0 .7rem; font-size: 1rem; }
 .github-island {
