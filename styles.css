@@ -20,6 +20,26 @@ main.wrap { padding-bottom: 2rem; }
 .name { margin: 0 0 .6rem; font-size: .9rem; font-weight: 650; color: #5d6776; }
 h1 { max-width: 950px; margin: 0; font-size: clamp(1.45rem, 2.6vw, 2rem); line-height: 1.3; }
 .subtitle { max-width: 900px; margin: .9rem 0 0; color: #505c6d; }
+.profile-links { margin: 1rem 0 0; padding-left: 1.25rem; }
+.profile-links li { margin: .2rem 0; }
+.profile-note { color: #505c6d; }
+.event-island, .project-island {
+  margin-top: .7rem;
+  border: 1px solid #cbd2dc;
+  border-radius: 6px;
+  background: #fff;
+  scroll-margin-top: 1rem;
+}
+.event-island > summary, .project-island > summary {
+  padding: .75rem .9rem;
+  font-weight: 600;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+summary:hover { background: #edf3ff; }
+summary:focus-visible { outline: 3px solid #202a38; outline-offset: 3px; }
+.island-content { padding: 0 .9rem .9rem; }
+.project-status { color: #505c6d; font-size: .9rem; }
 .chooser { padding-bottom: 1.4rem; }
 .chooser h2 { margin: 0 0 .7rem; font-size: 1rem; }
 .github-island {
@@ -41,6 +61,7 @@ h1 { max-width: 950px; margin: 0; font-size: clamp(1.45rem, 2.6vw, 2rem); line-h
 .github-island:hover { border-color: #174ba0; background: #edf3ff; }
 .github-island span { font-size: 1.25rem; }
 .achievement-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; }
+#tab-hack-club { grid-column: 1 / -1; }
 .achievement-tab {
   min-height: 56px;
   padding: .75rem .9rem;

@@ -11,20 +11,26 @@
 <body>
   <a class="skip-link" href="#achievements-heading">Skip to achievements</a>
   <header class="page-header wrap">
-    <p class="name">Aditya Verma</p>
-    <h1>My projects and achievements</h1>
-    <p class="subtitle">Welcome to my personal site. I'm Aditya, and I work on robotics and software. Choose a tab to explore my projects and achievements, with code, photos, and demo videos.</p>
+    <p class="name">Personal site</p>
+    <h1>Aditya Verma</h1>
+    <p class="subtitle">I build robots, electronics, and software. My projects range from garden robots and embedded systems to apps and games.</p>
+    <p class="subtitle">I'm interested in robotics, competitive programming, and making things work in the real world. This is where I share what I'm building and what I've learned along the way.</p>
+    <ul class="profile-links" aria-label="Find me online">
+      <li><a href="https://github.com/houseofthe051010" target="_blank" rel="noopener">GitHub: houseofthe051010</a> <span class="profile-note">(primary)</span></li>
+      <li><a href="https://github.com/GuzziFlipFlops" target="_blank" rel="noopener">GitHub: GuzziFlipFlops</a> <span class="profile-note">(secondary)</span></li>
+      <li><a href="https://www.youtube.com/@jstmelon" target="_blank" rel="noopener">YouTube</a></li>
+      <li><span class="profile-note">LinkedIn — link coming soon</span><!-- TODO: Add confirmed LinkedIn profile URL. --></li>
+    </ul>
   </header>
 
   <main class="wrap">
     <div class="chooser">
-      <h2 id="achievements-heading" tabindex="-1">Achievements &amp; projects</h2>
-      <a class="github-island" href="https://github.com/GuzziFlipFlops" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8594;</span></a>
+      <h2 id="achievements-heading" tabindex="-1">Explore my achievements</h2>
       <nav class="achievement-tabs" role="tablist" aria-label="Achievements and projects">
-        <button type="button" class="achievement-tab" role="tab" id="tab-usaco-platinum" aria-controls="usaco-platinum" aria-selected="true" tabindex="0">USACO Platinum</button>
+        <button type="button" class="achievement-tab" role="tab" id="tab-hack-club" aria-controls="hack-club" aria-selected="true" tabindex="0">Hack Club</button>
+        <button type="button" class="achievement-tab" role="tab" id="tab-usaco-platinum" aria-controls="usaco-platinum" aria-selected="false" tabindex="-1">USACO Platinum</button>
         <button type="button" class="achievement-tab" role="tab" id="tab-frc-team-365" aria-controls="frc-team-365" aria-selected="false" tabindex="-1">FIRST Team 365</button>
         <button type="button" class="achievement-tab" role="tab" id="tab-vex-team-19709v" aria-controls="vex-team-19709v" aria-selected="false" tabindex="-1">VEX TEAM 19709V</button>
-        <button type="button" class="achievement-tab" role="tab" id="tab-garden-rover" aria-controls="garden-rover" aria-selected="false" tabindex="-1">Autonomous Garden Rover</button>
         <button type="button" class="achievement-tab" role="tab" id="tab-humanoid-learning" aria-controls="humanoid-learning" aria-selected="false" tabindex="-1">Humanoid robot training</button>
         <button type="button" class="achievement-tab" role="tab" id="tab-ios-accessibility" aria-controls="ios-accessibility" aria-selected="false" tabindex="-1">Echosight Disability App</button>
         <button type="button" class="achievement-tab" role="tab" id="tab-swift-challenge" aria-controls="swift-challenge" aria-selected="false" tabindex="-1">Swift Student Challenge</button>
@@ -35,6 +41,44 @@
 
     <div class="evidence-content" id="evidence">
       <a class="return-link" href="#achievements-heading">&#8593; All achievements</a>
+<section class="evidence-panel" role="tabpanel" id="hack-club" aria-labelledby="tab-hack-club" tabindex="0">
+        <h2>Hack Club</h2>
+        <p>Explore the projects I have submitted to Hack Club programs.</p>
+        <details class="event-island" id="forge">
+          <summary>Forge</summary>
+          <div class="island-content">
+            <details class="project-island" id="garden-rover"><summary>Autonomous Garden Rover</summary><div class="island-content"><p>A garden robot I built with a friend, submitted to both Forge and Macondo.</p><p class="links"><a href="https://forge.hackclub.com/projects/3732">Forge submission</a></p>        <p>Me and my friend build this robot over the summer. I programmed low level C++ embedded hardware in bare metal using FREERTOS, making computer vision, using GPS, and low level communication between multiple sub systems and using a variety of communication protocols.</p>
+        <p>Here is a demo video of my robot:</p>
+        <iframe style="display:block;width:100%;aspect-ratio:16/9;border:0" src="https://www.youtube-nocookie.com/embed/P-olpegfmmU" title="Robot demo video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <p>Here is a demo video of my firmware:</p>
+        <iframe style="display:block;width:100%;aspect-ratio:16/9;border:0" src="https://www.youtube-nocookie.com/embed/vQ5m_EN1jJQ" title="Firmware demo video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <p>Here is the git repo with the full source code for the firmware and other details of the robot: <a href="https://github.com/houseofthe051010/Autonomous-Garden-Rover">https://github.com/houseofthe051010/Autonomous-Garden-Rover</a></p>
+</div></details>
+            <details class="project-island" id="forge-claw-drone"><summary>FPV Claw Grabbing Drone</summary><div class="island-content"><p>An FPV drone with four claw servos for grabbing objects. I built a custom ESP-NOW controller and documented the CAD, wiring, and firmware for the drone and controller.</p><p class="project-status">Build approved in October 2026.</p><p class="links"><a href="https://github.com/houseofthe051010/Claw-Drone">Project repository</a> · <a href="https://www.youtube.com/shorts/Rw3jiggKQBY">Flight demo</a> · <a href="https://forge.hackclub.com/projects/3733">Forge submission</a></p></div></details>
+            <details class="project-island" id="forge-recording-camera"><summary>Head-mounted recording camera</summary><div class="island-content"><p>A head-mounted camera with an adjustable TPU strap for recording build time-lapses.</p><p class="project-status">Approved in October 2026.</p><p class="links"><a href="https://github.com/houseofthe051010/head-mounted-camera-for-lapse-recordings">Project repository</a> · <a href="https://forge.hackclub.com/projects/3290">Forge submission</a></p></div></details>
+            <details class="project-island" id="forge-humanoid"><summary>Humanoid robot</summary><div class="island-content"><p>A human-sized humanoid robot project. My Forge submission covers the robot design and work on its components, including the legs and shins.</p><p class="project-status">Design in progress.</p><p class="links"><a href="https://github.com/houseofthe051010/Humanoid-Robot">Project repository</a> · <a href="https://forge.hackclub.com/projects/3734">Forge submission</a></p></div></details>
+          </div>
+        </details>
+        <details class="event-island" id="macondo">
+          <summary>Macondo</summary>
+          <div class="island-content">
+            <details class="project-island" id="macondo-garden-rover"><summary>Autonomous Garden Rover</summary><div class="island-content"><p>A garden robot I built with a friend, submitted to both Forge and Macondo.</p><p class="links"><a href="https://macondo.hackclub.com/projects/9276">Macondo submission</a></p>        <p>Me and my friend build this robot over the summer. I programmed low level C++ embedded hardware in bare metal using FREERTOS, making computer vision, using GPS, and low level communication between multiple sub systems and using a variety of communication protocols.</p>
+        <p>Here is a demo video of my robot:</p>
+        <iframe style="display:block;width:100%;aspect-ratio:16/9;border:0" src="https://www.youtube-nocookie.com/embed/P-olpegfmmU" title="Robot demo video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <p>Here is a demo video of my firmware:</p>
+        <iframe style="display:block;width:100%;aspect-ratio:16/9;border:0" src="https://www.youtube-nocookie.com/embed/vQ5m_EN1jJQ" title="Firmware demo video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <p>Here is the git repo with the full source code for the firmware and other details of the robot: <a href="https://github.com/houseofthe051010/Autonomous-Garden-Rover">https://github.com/houseofthe051010/Autonomous-Garden-Rover</a></p>
+</div></details>
+            <details class="project-island" id="macondo-soil-robot"><summary>Garden Soil Health Sampling Robot</summary><div class="island-content"><p>An ESP32 rover prototype for sampling soil in my garden. It uses a servo-driven sampling arm, measures soil electrical conductivity and environmental conditions, and logs sensor data onboard.</p><p class="links"><a href="https://github.com/houseofthe051010/Plant-Health-Monitor">Project repository</a> · <a href="https://macondo.hackclub.com/projects/9526">Macondo submission</a> · <a href="https://www.youtube.com/shorts/W9_TdJyh92A">Demo video</a></p></div></details>
+            <details class="project-island" id="macondo-claw-drone"><summary>FPV Claw Grabbing Drone</summary><div class="island-content"><p>An FPV drone with four claw servos for grabbing objects. I built a custom ESP-NOW controller and documented the CAD, wiring, and firmware for the drone and controller.</p><p class="links"><a href="https://github.com/houseofthe051010/Claw-Drone">Project repository</a> · <a href="https://www.youtube.com/shorts/Rw3jiggKQBY">Flight demo</a> · <a href="https://macondo.hackclub.com/projects/9527">Macondo submission</a></p></div></details>
+            <details class="project-island" id="macondo-ankle"><summary>Bipedal robot ankle system</summary><div class="island-content"><p>An ankle-system design for my bipedal robot, submitted as a hardware grant proposal.</p><p class="project-status">Design / grant proposal.</p><p class="links"><a href="https://github.com/houseofthe051010/Humanoid-Robot">Humanoid project repository</a> · <a href="https://macondo.hackclub.com/projects/9676">Macondo submission</a></p></div></details>
+          </div>
+        </details>
+        <details class="event-island" id="stardance">
+          <summary>Stardance</summary>
+          <div class="island-content"><p class="placeholder">Project details coming soon.</p><!-- TODO: Add confirmed Stardance submissions, descriptions, and links. --></div>
+        </details>
+      </section>
       <section class="evidence-panel" role="tabpanel" id="usaco-platinum" aria-labelledby="tab-usaco-platinum" tabindex="0">
         <figure class="project-proof">
           <img src="assets/usaco-platinum.jpg" alt="USACO Platinum email" width="589" height="1280" loading="lazy">
@@ -444,14 +488,6 @@ int main() {
  whenStarted1();
 }
 </code></pre>
-      </section>
-      <section class="evidence-panel" role="tabpanel" id="garden-rover" aria-labelledby="tab-garden-rover" tabindex="0">
-        <p>Me and my friend build this robot over the summer. I programmed low level C++ embedded hardware in bare metal using FREERTOS, making computer vision, using GPS, and low level communication between multiple sub systems and using a variety of communication protocols.</p>
-        <p>Here is a demo video of my robot:</p>
-        <iframe style="display:block;width:100%;aspect-ratio:16/9;border:0" src="https://www.youtube-nocookie.com/embed/P-olpegfmmU" title="Robot demo video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        <p>Here is a demo video of my firmware:</p>
-        <iframe style="display:block;width:100%;aspect-ratio:16/9;border:0" src="https://www.youtube-nocookie.com/embed/vQ5m_EN1jJQ" title="Firmware demo video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-        <p>Here is the git repo with the full source code for the firmware and other details of the robot: <a href="https://github.com/houseofthe051010/Autonomous-Garden-Rover">https://github.com/houseofthe051010/Autonomous-Garden-Rover</a></p>
       </section>
       <section class="evidence-panel" role="tabpanel" id="humanoid-learning" aria-labelledby="tab-humanoid-learning" tabindex="0">
         <p>All my humanoid training data is in this repo:</p>

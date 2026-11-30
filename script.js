@@ -20,7 +20,20 @@ function activateTab(tab, { focus = false, updateUrl = true } = {}) {
 
 function tabFromHash() {
   const hash = location.hash.slice(1);
-  return tabs.find((tab) => tab.getAttribute('aria-controls') === (aliases[hash] || hash));
+  const target = document.getElementById(aliases[hash] || hash);
+  const panel = target?.closest('[role="tabpanel"]');
+  return tabs.find((tab) => tab.getAttribute('aria-controls') === panel?.id);
+}
+
+function revealHashTarget() {
+  const hash = location.hash.slice(1);
+  const target = document.getElementById(aliases[hash] || hash);
+  if (!target?.closest('[role="tabpanel"]')) return;
+  // Open each enclosing event/project for links such as #garden-rover.
+  for (let parent = target; parent; parent = parent.parentElement) {
+    if (parent.tagName === 'DETAILS') parent.open = true;
+  }
+  if (target.matches('details')) target.scrollIntoView({ block: 'start' });
 }
 
 tabs.forEach((tab, index) => {
@@ -44,6 +57,10 @@ tabs.forEach((tab, index) => {
 
 window.addEventListener('hashchange', () => {
   const tab = tabFromHash();
-  if (tab) activateTab(tab, { updateUrl: false });
+  if (tab) {
+    activateTab(tab, { updateUrl: false });
+    revealHashTarget();
+  }
 });
 activateTab(tabFromHash() || tabs[0], { updateUrl: false });
+revealHashTarget();

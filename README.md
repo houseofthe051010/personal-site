@@ -2,9 +2,14 @@
 
 A simple personal site featuring my robotics, software projects, and computing achievements. Project tabs show one panel at a time, with code, photos, and demo videos. The original layout and styling are preserved. There is no framework or build step.
 
+The introduction and profile links appear first. GitHub accounts are labeled primary and secondary. The first achievement tab is Hack Club, with expandable Forge, Macondo, and Stardance sections and expandable projects inside each event. The Autonomous Garden Rover appears under both Forge and Macondo. Other achievements remain in their original tabs.
+
+LinkedIn and Stardance project details are marked as placeholders until confirmed. The YouTube channel and event submissions were identified from the owner's Slack messages and project review threads. No private messages or contact information are included in the page.
+
 ## Updating the page
 
 - Edit `index.html` to update the introduction or project details.
+- Replace the LinkedIn and Stardance TODOs when the exact links and submissions are available.
 - Keep source links beside the projects and achievements they describe.
 - For another project, add a tab button and its matching panel. Match `aria-controls` to the panel ID and `aria-labelledby` to the button ID.
 - `script.js` handles selection, keyboard navigation, and direct links to individual panels. With JavaScript disabled, all panels remain readable.
